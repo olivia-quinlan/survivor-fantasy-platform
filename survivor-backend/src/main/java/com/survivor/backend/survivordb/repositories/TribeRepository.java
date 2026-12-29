@@ -1,6 +1,6 @@
-package com.survivor.backend.repositories;
+package com.survivor.backend.survivordb.repositories;
 
-import com.survivor.backend.models.Tribe;
+import com.survivor.backend.survivordb.models.Tribe;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

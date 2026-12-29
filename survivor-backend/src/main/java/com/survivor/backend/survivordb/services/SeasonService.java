@@ -1,14 +1,17 @@
-package com.survivor.backend.services;
+package com.survivor.backend.survivordb.services;
 
-import com.survivor.backend.dtos.GlobalContestantHistoryDto;
-import com.survivor.backend.dtos.SeasonContestantDto;
-import com.survivor.backend.dtos.SeasonDto;
-import com.survivor.backend.dtos.TribeHistoryDto;
-import com.survivor.backend.models.*;
-import com.survivor.backend.repositories.ContestantTribeHistoryRepository;
-import com.survivor.backend.repositories.SeasonAppearanceRepository;
-import com.survivor.backend.repositories.SeasonRepository;
-import com.survivor.backend.repositories.TribeRepository;
+import com.survivor.backend.survivordb.controllers.dtos.GlobalContestantHistoryDto;
+import com.survivor.backend.survivordb.controllers.dtos.SeasonContestantDto;
+import com.survivor.backend.survivordb.controllers.dtos.SeasonDto;
+import com.survivor.backend.survivordb.controllers.dtos.TribeHistoryDto;
+import com.survivor.backend.survivordb.models.ContestantTribeHistory;
+import com.survivor.backend.survivordb.models.Season;
+import com.survivor.backend.survivordb.models.SeasonAppearance;
+import com.survivor.backend.survivordb.models.Tribe;
+import com.survivor.backend.survivordb.repositories.ContestantTribeHistoryRepository;
+import com.survivor.backend.survivordb.repositories.SeasonAppearanceRepository;
+import com.survivor.backend.survivordb.repositories.SeasonRepository;
+import com.survivor.backend.survivordb.repositories.TribeRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

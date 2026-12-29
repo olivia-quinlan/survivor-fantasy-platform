@@ -1,4 +1,4 @@
-package com.survivor.backend.models;
+package com.survivor.backend.survivordb.models;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

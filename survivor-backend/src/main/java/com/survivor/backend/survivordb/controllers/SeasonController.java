@@ -1,9 +1,9 @@
-package com.survivor.backend.controllers;
+package com.survivor.backend.survivordb.controllers;
 
-import com.survivor.backend.dtos.GlobalContestantHistoryDto;
-import com.survivor.backend.dtos.SeasonContestantDto;
-import com.survivor.backend.dtos.SeasonDto;
-import com.survivor.backend.services.SeasonService;
+import com.survivor.backend.survivordb.controllers.dtos.GlobalContestantHistoryDto;
+import com.survivor.backend.survivordb.controllers.dtos.SeasonContestantDto;
+import com.survivor.backend.survivordb.controllers.dtos.SeasonDto;
+import com.survivor.backend.survivordb.services.SeasonService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 

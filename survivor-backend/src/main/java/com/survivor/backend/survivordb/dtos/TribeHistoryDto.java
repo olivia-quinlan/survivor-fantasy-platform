@@ -1,4 +1,4 @@
-package com.survivor.backend.dtos;
+package com.survivor.backend.survivordb.controllers.dtos;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
